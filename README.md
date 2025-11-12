@@ -14,15 +14,15 @@
 
 ### 🛠️ Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,java,cpp,c,solidity,fastapi,foundry" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,python,java,cpp,c,solidity,fastapi,foundry,ether.js,wagmi" />
 </p>
 
 ---
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rupampradhan&show_icons=true&theme=tokyonight" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rupampradhan&theme=tokyonight" alt="GitHub streak" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=rupampr&show_icons=true&theme=tokyonight" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rupampr&theme=tokyonight" alt="GitHub streak" height="165" />
 </p>
 
 ---
@@ -42,9 +42,3 @@
 
 ---
 
-### ✨ Fun Fact
-> “Building decentralized systems today for a freer tomorrow.”
-
----
-
-⭐️ From [Rupam Pradhan](https://github.com/rupampradhan)
