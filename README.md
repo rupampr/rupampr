@@ -1,6 +1,6 @@
 <!-- Profile Header -->
 <h1 align="center">👋 Hi, I'm Rupam Pradhan</h1>
-<h3 align="center">💻 B.Tech in IT | DeFi & Blockchain Enthusiast | DAO Governance Researcher</h3>
+<h3 align="center">💻 B.Tech in IT | DeFi & Blockchain Enthusiast </h3>
 
 ---
 
